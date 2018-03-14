@@ -1,4 +1,5 @@
 Цель проекта - приобретение практических навыком работы с Symfony Framework.
+<br>
 Структура БД представлена ниже.
 
 ![](https://lh5.googleusercontent.com/s7OWeAs_lewoifEUkWzfv-yPAUbtbkwoYYldZGVt9XEFa3AvUXnRmeTMjKX5OFZEiBBDUPTySIxS2vf3N9FV=w1600-h769-rw)
