@@ -10,6 +10,7 @@
 
 ![](https://lh3.googleusercontent.com/dA9xTbk7Z6WJ0iYKkEj9BHOEhH-Blza-rYDJ9MRTrOuxTYaWgc_i5uk15QgWdzCQ7I8CnznRHPUsgQEi7lOH=w1600-h769-rw)
 <br>
+<br>
 Сущность товара представлена <b>EAV моделью</b>. 
 <br>
 Некоторые Методы в Контроллерах слишком "толстые" и могли быть реализованы с помощью гибких возможностей данного фреймворка, но некоторые данные мне хотелось обработать вручную, а некоторые возможности Symfony я узнал после написания метода.
@@ -17,10 +18,10 @@
 Все это конечно оправдания, но  данный проект и претендует на эталон примера использования Symfony.
 <br>
 <br>
-Lauout:
+<b>Lauout:</b>
 <br>
 ![](https://lh3.googleusercontent.com/_Htqf28WoZ84VWvWhXoljZhZHtoVpWD7vMl-ZL_dtFaR8kOaDZykvV0z9C40qjzRbihPXtsLHF9ClVkA-PMv=w1600-h769-rw)
 <br>
 <br>
-Admin-menu:
+<b>Admin-menu:</b>
 ![](https://lh3.googleusercontent.com/pdcMIOma3v3uJu1DyhZIb5-cXDVrJBv1jIrek0m05wU9g_ZzOg3oQkfyONzZdv6VtchKfep9wlEqeEXKjp0E=w1600-h769-rw)
