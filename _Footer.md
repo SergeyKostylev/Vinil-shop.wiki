@@ -2,7 +2,7 @@
 <br>
 Структура БД представлена ниже.
 
-![](https://lh5.googleusercontent.com/s7OWeAs_lewoifEUkWzfv-yPAUbtbkwoYYldZGVt9XEFa3AvUXnRmeTMjKX5OFZEiBBDUPTySIxS2vf3N9FV=w1600-h769-rw)
+![](https://lh3.googleusercontent.com/dA9xTbk7Z6WJ0iYKkEj9BHOEhH-Blza-rYDJ9MRTrOuxTYaWgc_i5uk15QgWdzCQ7I8CnznRHPUsgQEi7lOH=w1600-h769-rw)
 
 Сущность товара представлена EAV моделью. 
 <br>
@@ -13,8 +13,8 @@
 <br>
 Lauout выглядит следующим образом:
 <br>
-![](https://lh3.googleusercontent.com/9LJaXFpVfkUVgLDeNTzCABqFoetEwHDiW0e8TXpz3XKg3UQpGWuFIJV2Hz9bceznFdWoFRxYg3bmcXoylYzh=w1600-h769-rw)
+![](https://lh3.googleusercontent.com/_Htqf28WoZ84VWvWhXoljZhZHtoVpWD7vMl-ZL_dtFaR8kOaDZykvV0z9C40qjzRbihPXtsLHF9ClVkA-PMv=w1600-h769-rw)
 <br>
 <br>
 Admin-menu:
-![](https://lh6.googleusercontent.com/XX6h0-4jFAeQKTHhWd_eWTS70np-huxD-NybsBvagyIjmkOniWSSKnpkdO9AsPbztWYgKREPWVh8IpPwZzSP=w1600-h769-rw)
+![](https://lh3.googleusercontent.com/pdcMIOma3v3uJu1DyhZIb5-cXDVrJBv1jIrek0m05wU9g_ZzOg3oQkfyONzZdv6VtchKfep9wlEqeEXKjp0E=w1600-h769-rw)
