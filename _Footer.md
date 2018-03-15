@@ -1,5 +1,7 @@
 Цель проекта - приобретение практических навыков работы с Symfony Framework.
 <br>
+Сайт размещен по адресу http://vinil-music-shop.pp.ua/
+<br>
 Структура БД представлена ниже.
 
 ![](https://lh3.googleusercontent.com/dA9xTbk7Z6WJ0iYKkEj9BHOEhH-Blza-rYDJ9MRTrOuxTYaWgc_i5uk15QgWdzCQ7I8CnznRHPUsgQEi7lOH=w1600-h769-rw)
